@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IT Support Chatbot</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header class="chat-header">
+      <div class="chat-header__brand">
+        <div class="chat-header__logo" aria-label="IT Support logo">
+          <span class="chat-header__logo-icon">🛠️</span>
+        </div>
+        <div>
+          <p class="chat-header__label">IT Support</p>
+          <h1>IT Support ChatBot</h1>
+        </div>
+      </div>
+      <div class="chat-header__meta">
+        <span class="chat-header__status">
+          <span class="chat-header__status-dot"></span>
+          Online
+        </span>
+        <span class="chat-header__sub">AI Support Agent</span>
+      </div>
+    </header>
+    <div id="chat-box" class="chat-box"></div>
+    <form id="chat-form">
+      <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
